@@ -1,4 +1,4 @@
-Welcome to your Lovable project
+#Welcome to Nexus
 
 deployed URL: https://nexus-iotafive.lovable.app
 
